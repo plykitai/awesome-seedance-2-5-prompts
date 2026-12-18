@@ -1,0 +1,142 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-seedance-2-5-prompts",
+  "model_slug": "seedance-2-5",
+  "official_model_name": "Seedance 2.5",
+  "official_maker": "ByteDance",
+  "canonical_url": "https://plykit.ai/seedance-2-5",
+  "lifecycle_status": "ACTIVE",
+  "modes": [
+    "text-to-video",
+    "image-to-video",
+    "reference-to-video"
+  ],
+  "credit_summary_en": "Transparent per-run upfront credit quote in Plykit Studio; technical or safety failures auto-refund 100%.",
+  "prompt_count": 16,
+  "prompts": [
+    {
+      "id": "sd25-01",
+      "title_en": "Selfie-Style Skincare UGC Ad",
+      "title_zh": "护肤品臂距自拍口播 UGC 广告",
+      "mode": "ecommerce_ad",
+      "file": "prompts/sd25-01.md",
+      "attribution": "Inspired by @abxxai (X: https://x.com/abxxai/status/2095179656802844727)"
+    },
+    {
+      "id": "sd25-02",
+      "title_en": "Luxury Perfume Commercial at Golden Hour Penthouse",
+      "title_zh": "黄金时刻曼哈顿顶层高奢香水广告",
+      "mode": "ecommerce_ad",
+      "file": "prompts/sd25-02.md",
+      "attribution": "Inspired by @AIwithZeeshi (X: https://x.com/AIwithZeeshi/status/2110579418271818208)"
+    },
+    {
+      "id": "sd25-03",
+      "title_en": "30s Vertical Coffee Machine Time-Coded UGC Ad",
+      "title_zh": "30s 咖啡机竖屏分时分段 UGC 测评广告",
+      "mode": "ecommerce_ad",
+      "file": "prompts/sd25-03.md",
+      "attribution": "Inspired by @SadiaMalik182 (X: https://x.com/SadiaMalik182/status/2085947010293883115)"
+    },
+    {
+      "id": "sd25-04",
+      "title_en": "Woody Perfume Bottle, Mist & Luxury Score Commercial",
+      "title_zh": "木质调香水玻璃瓶与喷雾拟音对比广告",
+      "mode": "ecommerce_ad",
+      "file": "prompts/sd25-04.md",
+      "attribution": "Inspired by @Caromuffet (X: https://x.com/Caromuffet/status/2130718861339337195)"
+    },
+    {
+      "id": "sd25-05",
+      "title_en": "Cozy Pastel Blanket Collection Lifestyle Motion Ad",
+      "title_zh": "粉彩家居毛毯悬浮质感动态生活方式广告",
+      "mode": "ecommerce_ad",
+      "file": "prompts/sd25-05.md",
+      "attribution": "Inspired by @Just_sharon7 (X: https://x.com/Just_sharon7/status/2132454965176152273)"
+    },
+    {
+      "id": "sd25-06",
+      "title_en": "Five Fashion Looks in a Parisian Penthouse (Seamless Loop)",
+      "title_zh": "巴黎顶层公寓五套时装无缝循环变装 Lookbook",
+      "mode": "ecommerce_ad",
+      "file": "prompts/sd25-06.md",
+      "attribution": "Inspired by @codewithhajra (X: https://x.com/codewithhajra/status/2117859525734674842)"
+    },
+    {
+      "id": "sd25-07",
+      "title_en": "Localized Biscuit Ad Edit: Swap to Ice Cream Bars",
+      "title_zh": "饼干广告局部编辑无缝替换成雪糕（多图参考 V2V）",
+      "mode": "ecommerce_ad",
+      "file": "prompts/sd25-07.md",
+      "attribution": "Inspired by 卡尔 (WeChat: https://mp.weixin.qq.com/s/bNtxe27sQfGVig40VCAd_Q?goodcase=doc2-biscuit-to-icecream-swap)"
+    },
+    {
+      "id": "sd25-08",
+      "title_en": "Official One-Take Handheld Gimbal Tracking Shot Through Backstage Curtain",
+      "title_zh": "官方首发示范：30s 一镜到底推穿红幕进入后台化妆间",
+      "mode": "cinematic_camera",
+      "file": "prompts/sd25-08.md",
+      "attribution": "Inspired by ByteDance Seed Team (Official_ByteDance_Seed: https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)"
+    },
+    {
+      "id": "sd25-09",
+      "title_en": "AI Filmmaking Camera Control: 137 Moves via 3D Pill Reference",
+      "title_zh": "Three.js 3D 胶囊白模精准运镜 137 套电影镜头工程库",
+      "mode": "cinematic_camera",
+      "file": "prompts/sd25-09.md",
+      "attribution": "Inspired by sirioberati (GitHub: https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5)"
+    },
+    {
+      "id": "sd25-10",
+      "title_en": "35mm Cliff Wingsuit Jump Over the Sea in One Take",
+      "title_zh": "35mm 悬崖翼装跳伞环海一镜到底（3,811 字超精细物理与声场提示词）",
+      "mode": "cinematic_camera",
+      "file": "prompts/sd25-10.md",
+      "attribution": "Inspired by @mrdejie (X: https://x.com/mrdejie/status/2085996752809927146)"
+    },
+    {
+      "id": "sd25-11",
+      "title_en": "Flythroughs: Opera House, Exploded Watch Movement & Dragon Siege",
+      "title_zh": "悉尼歌剧院、拆解机械表与巨龙攻城空间穿越评测",
+      "mode": "cinematic_camera",
+      "file": "prompts/sd25-11.md",
+      "attribution": "Inspired by @ArtificialAnlys (X: https://x.com/ArtificialAnlys/status/2123581865965855205)"
+    },
+    {
+      "id": "sd25-12",
+      "title_en": "30s Vertical One-Take Silver Dart Through Victorian Greenhouse",
+      "title_zh": "30s 9:16 维多利亚玻璃温室银镖穿花一镜到底",
+      "mode": "cinematic_camera",
+      "file": "prompts/sd25-12.md",
+      "attribution": "Inspired by @Aqsahere_ (X: https://x.com/Aqsahere_/status/2127386601680687114)"
+    },
+    {
+      "id": "seedance-2-5-qs-1",
+      "title_en": "Dusk scooter reveal",
+      "title_zh": "黄昏街景新品登场",
+      "mode": "text-to-video",
+      "file": "prompts/seedance-2-5-qs-1.md"
+    },
+    {
+      "id": "seedance-2-5-qs-2",
+      "title_en": "Skincare bottle drift",
+      "title_zh": "护肤瓶身微光推镜",
+      "mode": "image-to-video",
+      "file": "prompts/seedance-2-5-qs-2.md"
+    },
+    {
+      "id": "seedance-2-5-qs-3",
+      "title_en": "Perfume light ramp",
+      "title_zh": "首尾帧光影渐变",
+      "mode": "first-last-frame",
+      "file": "prompts/seedance-2-5-qs-3.md"
+    },
+    {
+      "id": "seedance-2-5-qs-4",
+      "title_en": "21:9 skybridge flight",
+      "title_zh": "21:9 云海天桥航拍",
+      "mode": "first-last-frame",
+      "file": "prompts/seedance-2-5-qs-4.md"
+    }
+  ]
+}
